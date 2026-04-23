@@ -134,6 +134,8 @@ class RMModelType:
 
 
 class MLLMModelType:
+    walkgpt = 'walkgpt'
+
     qwen_vl = 'qwen_vl'
     qwen_audio = 'qwen_audio'
     qwen2_vl = 'qwen2_vl'

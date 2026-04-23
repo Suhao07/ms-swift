@@ -317,6 +317,12 @@ class BaseArguments(GenerationArguments, QuantizeArguments, DataArguments, Templ
             return load_by_unsloth(self)
         res = self.get_model_kwargs()
         res.update(kwargs)
+        base_model_kwargs = dict(getattr(self, 'model_kwargs', None) or {})
+        call_model_kwargs = res.get('model_kwargs') or {}
+        if call_model_kwargs:
+            base_model_kwargs.update(call_model_kwargs)
+        if base_model_kwargs:
+            res['model_kwargs'] = base_model_kwargs
         # compat rlhf
         res['model_id_or_path'] = model or self.model
         res['model_type'] = model_type or self.model_type

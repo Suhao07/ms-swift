@@ -244,4 +244,5 @@ class ModelArguments:
             'num_labels': self.num_labels,
             'problem_type': self.problem_type,
             'init_strategy': self.init_strategy,
+            'model_kwargs': self.model_kwargs,
         }

@@ -129,6 +129,8 @@ class RMTemplateType:
 
 
 class MLLMTemplateType:
+    walkgpt_v1 = 'walkgpt_v1'
+
     qwen_vl = 'qwen_vl'
     qwen_audio = 'qwen_audio'
     qwen2_vl = 'qwen2_vl'
